@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+/storage/
+/app
+/app.exe
+/node_modules/
+/public/build/
+/public/hot
